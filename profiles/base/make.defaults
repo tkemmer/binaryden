@@ -12,6 +12,6 @@ ACCEPT_LICENSE="-* @BINARY-REDISTRIBUTABLE"
 USE="acl acpi bzip2 gdbm -geolocation -gnome -gtk ipv6 -kde ncurses nls udisks unicode vim-syntax -webkit -wxwidgets -X"
 
 L10N="-* en-US en"
-PHP_TARGETS="-* php8-3"
+PHP_TARGETS="-* php8-5"
 PYTHON_SINGLE_TARGET="-* python3_14"
 PYTHON_TARGETS="-* python3_14"
